@@ -1,0 +1,47 @@
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #301352;
+    margin: 0;
+    padding: 20px;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+}
+
+
+
+button {
+    background-color: #4CAF50; /* Green */
+    border: 2px solid #724caf;
+    color: blueviolet;
+    padding: 15px 32px;
+    text-align: center;
+    
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+  
+
+}
+
+.container {
+    border-radius: 20px;
+    background-color: #143f42;
+    width: 30%;
+    padding: 20px;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    background-color: #5da5a7;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 20px;
+    
+}
